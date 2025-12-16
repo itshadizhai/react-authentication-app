@@ -20,18 +20,18 @@ const INPUT_FIELD = [
   },
   {
     name: 'password',
-    label: 'Пароль',
+    label: 'Password',
     type: 'password',
   },
 ];
 
 const schema = yup.object().shape({
-  email: yup.string().email('Неверная почта').required('Напишите email'),
+  email: yup.string().email('Wrong email').required('Enter Email'),
   password: yup
     .string()
-    .min(6, 'Пароль должен быть больше 6 символов')
-    .max(16, 'Пароль должен быть меньше 16 символов')
-    .required('Напишите пароль!'),
+    .min(6, 'Password should be no less than 6 symbols')
+    .max(16, 'Password should be less than 16 symbols')
+    .required('Enter Email!'),
 }).required();
 
 const SignIn: React.FC = () => {
@@ -86,9 +86,11 @@ const SignIn: React.FC = () => {
         </Box>
       )}
 
-      <h4 onClick={navigateToSignUp}>зарегистрироваться</h4>
+      <h4 onClick={navigateToSignUp}>Sign Up</h4>
 
-      <h4 onClick={navigateToForgotPassword}>забыли пароль?</h4>
+      <h4 onClick={navigateToForgotPassword}>Forgot Password?</h4>
+
+      
     </Box>
   );
 };

@@ -13,7 +13,7 @@ const UserProfileComponent: React.FC = () => {
 
     return () => {
       dispatch(clearUser());
-    };
+    }; 
   }, [dispatch]);
 
   if (loading) {

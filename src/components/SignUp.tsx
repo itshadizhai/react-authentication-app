@@ -22,33 +22,33 @@ const INPUT_FIELD = [
   },
   {
     name: 'password',
-    label: 'Пароль',
+    label: 'Password',
     type: 'password',
   },
   {
     name: 'userName',
-    label: 'Имя пользователя',
+    label: 'Username',
     type: 'text',
   },
   {
     name: 'photo',
-    label: 'Фото (URL)',
+    label: 'Picture (URL)',
     type: 'text',
   },
 ];
 
 const schema = yup.object().shape({
-  email: yup.string().email('Неверная почта').required('Напишите email'),
+  email: yup.string().email('Wrong email').required('Enter email'),
   password: yup
     .string()
-    .min(6, 'Пароль должен быть больше 6 символов')
-    .max(16, 'Пароль должен быть меньше 16 символов')
-    .required('Напишите пароль!'),
+    .min(6, 'Password should be no less than 6 symbols')
+    .max(16, 'Password should be less than 16 symbols')
+    .required('Enter password!'),
   userName: yup
     .string()
-    .required('Введите имя пользователя')
-    .min(3, 'Имя пользователя должно быть больше 3 символов'),
-  photo: yup.string().url('Введите корректный URL').required('Введите URL фото'),
+    .required('Enter username')
+    .min(3, 'Username should be no less than 3 symbols'),
+  photo: yup.string().url('Enter correct URL').required('Enter URL picture'),
 }).required();
 
 const SignUp: React.FC = () => {
@@ -92,10 +92,10 @@ const SignUp: React.FC = () => {
         </div>
       ))}
       <Button type="submit" variant="contained" size="large">
-        Добавить
+        Add
       </Button>
 
-      <h4 onClick={navigateToSignIn}>уже есть аккаунт?</h4>
+      <h4 onClick={navigateToSignIn}>Already have an account?</h4>
     </Box>
   );
 };
