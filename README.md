@@ -1,30 +1,39 @@
-# React + TypeScript + Vite
+# 🔐 React Authentication App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A front-end authentication application built with **React and TypeScript**, implementing real-world auth flows, protected routes, and scalable state management.
 
-Currently, two official plugins are available:
+## ✨ Features
+- Sign Up, Sign In, Logout
+- Forgot Password & Reset Password flow
+- Protected routes based on auth state
+- Global user session management
+- Loading & error handling for better UX
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🛠 Tech Stack
+- React
+- TypeScript
+- Redux Toolkit
+- React Router v6
+- Axios
+- Material UI (MUI)
+- Vite
 
-## Expanding the ESLint configuration
+## 🧠 What I Built
+- Implemented authentication logic using **Redux Toolkit slices and async thunks**
+- Managed global auth state (user, loading, error) with a typed Redux store
+- Built **protected/private routes** with React Router v6
+- Integrated **Axios** for async API requests and centralized error handling
+- Created reusable, responsive UI components using **Material UI**
+- Applied **TypeScript** for type-safe state, actions, and components
 
-If you are developing a production application, we recommend updating the configuration to enable type aware lint rules:
+## 🔍 Key Implementation Details
+- Managed authentication state (user, loading, errors) using **Redux Toolkit slices**
+- Built **private/protected routes** to restrict access based on auth state
+- Centralized API communication with **Axios** and async thunks
+- Applied **TypeScript** for type-safe Redux store, hooks, and components
+- Improved UX with loading indicators, form validation, and error messages
 
-- Configure the top-level `parserOptions` property like this:
 
-```js
-export default {
-  // other rules...
-  parserOptions: {
-    ecmaVersion: 'latest',
-    sourceType: 'module',
-    project: ['./tsconfig.json', './tsconfig.node.json'],
-    tsconfigRootDir: __dirname,
-  },
-}
-```
+## 🎯 Purpose
+This project was built to practice **production-level authentication patterns** in React, focusing on clean architecture, scalable state management, and user experience.
 
-- Replace `plugin:@typescript-eslint/recommended` to `plugin:@typescript-eslint/recommended-type-checked` or `plugin:@typescript-eslint/strict-type-checked`
-- Optionally add `plugin:@typescript-eslint/stylistic-type-checked`
-- Install [eslint-plugin-react](https://github.com/jsx-eslint/eslint-plugin-react) and add `plugin:react/recommended` & `plugin:react/jsx-runtime` to the `extends` list
